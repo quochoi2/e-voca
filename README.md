@@ -43,3 +43,34 @@ Gợi ý thông minh: Hỗ trợ khi gặp khó khăn
 Kiểm tra tự động: Tự động chấm điểm và chuyển câu
 
 Nhập liệu nhanh: Hỗ trợ phím Enter
+
+cấu trúc chính: 
+e-voca/
+├── src/
+│   ├── components/
+│   │   ├── sections/          # Các trang chính
+│   │   │   ├── VocabularyManager.jsx
+│   │   │   ├── FlashcardSection.jsx
+│   │   │   ├── QuizSection.jsx
+│   │   │   ├── WritingQuiz.jsx
+│   │   │   └── DictionarySection.jsx
+│   │   └── common/           # Component tái sử dụng
+│   │       ├── VocabularyForm.jsx
+│   │       ├── VocabularyTable.jsx
+│   │       └── FileImportExport.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── public/
+├── package.json
+└── vite.config.js
+
+cài đặt:
+1. git clone https://github.com/quochoi2/e-voca.git
+2. npm i
+3. npm run dev
+
+
+👨‍💻 Tác giả:
+Hoi Nguyen
+Email: nguyenquochoibacninh@gmail.com
