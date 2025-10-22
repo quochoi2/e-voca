@@ -1,16 +1,45 @@
-# React + Vite
+E-Voca là ứng dụng web hiện đại giúp bạn học từ vựng tiếng Anh hiệu quả thông qua các phương pháp học tập thông minh và tương tác.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ Tính năng nổi bật
+📋 Quản lý từ vựng thông minh
+https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Vocabulary+Management+-+Import+Export+Edit+Delete
 
-Currently, two official plugins are available:
+Import/Export Excel: Dễ dàng nhập xuất dữ liệu từ file Excel
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Thêm/Sửa/Xóa: Quản lý từ vựng linh hoạt
 
-## React Compiler
+Tìm kiếm thông minh: Tìm kiếm theo từ vựng, nghĩa, loại từ
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+Phân trang: Hỗ trợ xem nhiều từ vựng với phân trang
 
-## Expanding the ESLint configuration
+🎴 Học với Flashcard
+https://via.placeholder.com/800x400/10B981/FFFFFF?text=Flashcard+Learning+-+Flip+Cards+with+Pronunciation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Thẻ học tương tác: Click để lật thẻ xem nghĩa
+
+Phát âm tích hợp: Nghe phát âm chuẩn với Web Speech API
+
+Hiệu ứng 3D: Trải nghiệm lật thẻ chân thực
+
+Tự động chuyển thẻ: Điều hướng dễ dàng
+
+🎯 Kiểm tra đa dạng
+https://via.placeholder.com/800x400/F59E0B/FFFFFF?text=Interactive+Quizzes+-+Multiple+Choice+Writing+Tests
+
+📝 Quiz Trắc nghiệm
+Tự động phát âm: Nghe từ vựng khi hiển thị câu hỏi
+
+Tự động chuyển câu: Sau 2 giây khi trả lời
+
+Đáp án tức thì: Biết kết quả ngay lập tức
+
+Theo dõi điểm số: Xem tiến độ học tập
+
+✍️ Quiz Viết
+Hai chế độ: EN→VI và VI→EN
+
+Gợi ý thông minh: Hỗ trợ khi gặp khó khăn
+
+Kiểm tra tự động: Tự động chấm điểm và chuyển câu
+
+Nhập liệu nhanh: Hỗ trợ phím Enter
